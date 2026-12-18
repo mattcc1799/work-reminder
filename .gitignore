@@ -1,0 +1,8 @@
+# 个人任务数据（不要提交）
+reminders.json
+reminders.json.bak
+
+# 系统 / 临时文件
+Thumbs.db
+Desktop.ini
+*.log
