@@ -2,6 +2,10 @@
 
 一个轻量的 Windows 桌面托盘任务提醒小工具：自己添加「任务内容 + 提醒时间」，到点后在桌面右下角弹气泡提醒。纯 PowerShell + WinForms 实现，不依赖任何第三方库，Win10 / Win11 开箱即用。
 
+## 下载
+
+前往 [Releases](https://github.com/mattcc1799/work-reminder/releases) 下载 `WorkReminder-v1.0-portable.zip`，解压后双击 `StartReminder.vbs` 即可使用。
+
 ## 功能
 
 - **托盘常驻**：程序缩在右下角托盘区，不占任务栏，不打扰工作。
