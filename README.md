@@ -70,7 +70,7 @@
 
 ## 取消开机自启
 
-双击 `取消开机自启.vbs`，或删除 `%APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup\WorkReminder.vbs`。
+双击 `取消开机自启.vbs`，或删除启动文件夹里的 `WorkReminder.vbs`（按 `Win + R` 输入 `shell:startup` 回车即可打开该文件夹）。
 
 ## English
 
